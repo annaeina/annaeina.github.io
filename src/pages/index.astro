@@ -91,17 +91,22 @@ const homePath = getRelativeLocaleUrl(locale, "");
     <section class="border-border border-b py-10">
       <h2 class="mb-6 text-2xl font-semibold">Education</h2>
 
-      <div>
-        <div class="flex flex-col justify-between gap-1 sm:flex-row">
-          <div>
-            <h3 class="text-lg font-semibold">
-              Southern University of Science and Technology (SUSTech)
-            </h3>
-
-            <p class="mt-1">B.S. in Computer Science · Turing Class</p>
-          </div>
-
-          <span class="text-sm opacity-70"> Shenzhen, China </span>
+      <div class="flex flex-wrap justify-between gap-x-3 gap-y-1 md:flex-col">
+        <div class="contents md:flex md:items-baseline md:gap-3">
+          <h3 class="w-full text-lg font-semibold text-balance">
+            Southern University of Science and Technology (SUSTech)
+          </h3>
+          <span class="order-1 text-sm whitespace-nowrap opacity-70">
+            Shenzhen, China
+          </span>
+        </div>
+        <div class="contents md:flex md:items-baseline md:gap-3">
+          <p class="w-full text-sm sm:text-base">
+            B.S. in Computer Science · Turing&nbsp;Class
+          </p>
+          <span class="order-1 text-sm whitespace-nowrap opacity-70">
+            <time datetime="2024-09">Sep 2024</time> – Present
+          </span>
         </div>
       </div>
     </section>
