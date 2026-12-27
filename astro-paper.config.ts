@@ -31,7 +31,11 @@ export default defineAstroPaperConfig({
   socials: [
     { name: "github",   url: "https://github.com/annaeina" },
    // { name: "x",        url: "https://x.com/username" },
-   // { name: "linkedin", url: "https://www.linkedin.com/in/username/" },
+    {
+      name: "linkedin",
+      url: "https://www.linkedin.com/in/linglin-he-080538390/",
+      linkTitle: "Linglin He on LinkedIn",
+    },
     { name: "mail",     url: "mailto:annahe0092@gmail.com" },
   ],
   shareLinks: [
