@@ -30,7 +30,7 @@ export const research: ResearchEntry[] = [
     imageHeight: 1254,
     title:
       "RetVDQ: Retrieval-Aware Variable-Depth Residual Quantization for Visual Document Retrieval",
-    venue: "Manuscript under review",
+    venue: "ICLR 2027 · Accepted",
   },
   {
     image: "voice-padding.png",
